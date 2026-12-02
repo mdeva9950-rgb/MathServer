@@ -6,10 +6,17 @@
 
 
 ## FORMULA:
-P = I<sup>2</sup>R
-<br> P --> Power (in watts)
-<br> I --> Intensity
-<br> R --> Resistance
+\[
+A = 2\pi r(r+h)
+\]
+
+**Where:**
+- `A` = Total Surface Area
+- `r` = Radius
+- `h` = Height
+- `π` = 3.141
+
+**Unit:** Square units (m², cm²).
 
 ## DESIGN STEPS:
 
