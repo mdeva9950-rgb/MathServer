@@ -48,7 +48,7 @@ Publish the website in the given URL.
 
 ```
 urls.py
------code-------
+<-----code------->
 
 from django.contrib import admin
 from django.urls import path
@@ -63,7 +63,7 @@ urlpatterns = [
 ```
 templates/areaCalc/area.html
 
-------------Code----------------
+<------------Code---------------->
 
 <!DOCTYPE html>
 <html>
