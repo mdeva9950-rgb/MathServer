@@ -5,18 +5,23 @@
  To design a website to calculate the power of a lamp filament in an incandescent bulb in the server side. 
 
 
-## FORMULA:
-\[
-A = 2\pi r(r+h)
-\]
+### FORMULA
 
-**Where:**
-- `A` = Total Surface Area
-- `r` = Radius
-- `h` = Height
-- `π` = 3.141
+## Surface Area of a Right Circular Cylinder
 
-**Unit:** Square units (m², cm²).
+### Formula
+
+
+#### A = 2πr(r + h)
+
+
+### Where:
+- **A** = Total Surface Area
+- **r** = Radius of the Cylinder
+- **h** = Height of the Cylinder
+- **π** = Pi (3.14159)
+
+**Unit:** Square Units (m² / cm²)
 
 ## DESIGN STEPS:
 
